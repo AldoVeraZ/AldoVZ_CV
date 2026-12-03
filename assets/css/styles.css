@@ -652,3 +652,26 @@ img {
     column-gap: 3.5rem;
   }
 }
+
+/* ===== LISTA EXPERIENCIA LABORAL ===== */
+
+.experience__list {
+  list-style: disc; /* Vuelve a mostrar los puntos */
+  padding-left: 1.2rem; /* Separa los puntos del borde izquierdo */
+  margin-top: 0.5rem;
+}
+
+.experience__list li {
+  display: list-item; /* Cada elemento se comporta como item de lista */
+  margin-bottom: 0.35rem; /* Espacio entre cada punto */
+  line-height: 1.5;
+}
+
+.experience__line--hospital {
+  height: 103%;
+}
+
+/* Mantiene el ajuste al generar el CV en PDF */
+.scale-cv .experience__line--hospital {
+  height: 103%;
+}
