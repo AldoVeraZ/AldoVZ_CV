@@ -183,8 +183,37 @@ body.scale-cv {
   gap: 0.25rem;
 }
 
+/*========== AJUSTE DE HABILIDADES PARA PDF ==========*/
+
+.scale-cv .skills__content {
+  /* Mantiene las dos columnas y reduce su separación */
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 0.5rem;
+}
+
 .scale-cv .skills__name {
   margin-bottom: var(--mb-1);
+
+  /* Evita la superposición de las líneas de texto */
+  line-height: 1.5;
+
+  /* Permite distribuir correctamente el texto */
+  white-space: normal;
+  min-width: 0;
+
+  /* Alinea la viñeta con la primera línea */
+  align-items: flex-start;
+}
+
+.scale-cv .skills__circle {
+  /* Evita que los puntos se deformen al reducir el CV */
+  flex-shrink: 0;
+
+  /* Reduce la separación entre el punto y el texto */
+  margin-right: 0.4rem;
+
+  /* Alineación vertical del punto */
+  margin-top: 0.45rem;
 }
 
 .scale-cv .interests__container {
@@ -503,6 +532,9 @@ img {
   background-color: var(--text-color);
   border-radius: 50%;
   margin-right: 0.75rem;
+
+  /* Evita que los puntos se encojan o deformen */
+  flex-shrink: 0;
 }
 
 /*========== CERTIFICATES ==========*/
